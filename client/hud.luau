@@ -1,4 +1,4 @@
--- What KZ shows, and its keys. The server does the work: a key only sends it a command.
+-- the server does the work, a key only sends it a command
 local at, points, tps, since, done = 0, 0, 0, nil, nil
 local drawn = false
 local KEYS = { { "F1", "cp" }, { "F2", "tp" }, { "F3", "prev" }, { "F4", "next" }, { "F5", "r" } }

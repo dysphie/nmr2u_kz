@@ -1,12 +1,11 @@
--- KZ: the timer, checkpoints and teleports of every player. This script decides everything; the players' own scripts
--- ask and show. Source Maps leaves the map's zones in map.zones: "start x y z x y z" and "end x y z x y z", two corners
--- in the map's units.
+-- this script decides everything. zones come in map.zones: "start x y z x y z" and "end x y z x y z", two corners in
+-- the map's units
 local runs, zones, map = {}, {}, nil
 local MOST = 200
 
 local function Corner(o, k, x, y, z)
     return Vector(o.x + x * k, o.y - y * k, o.z + z * k)
-end -- Source's y axis is the other way
+end -- source's y axis is the other way
 local function Point(text)
     local v = string.split(text, " ")
     return Vector(tonumber(v[1]), tonumber(v[2]), tonumber(v[3]))
